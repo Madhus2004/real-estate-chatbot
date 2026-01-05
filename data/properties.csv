@@ -1,0 +1,141 @@
+city,project_name,locality_cleaned,min_price_lac,max_price_lac,bhk_list,possession_year,possession_status
+Chennai,TVS Emerald Udyana Phase III,Medavakkam,69.6,131,"[2, 3]",2028,Under Construction
+Chennai,Appaswamy Altezza,Kottivakkam,200,560,"[2, 3, 4]",,Ready to Move
+Chennai,TVS Emerald Verde Vista,Padur,69.4,195,"[2, 3]",2028,Under Construction
+Chennai,Appaswamy Wingfield,Kottivakkam,275,438,"[3, 4]",,Ready to Move
+Chennai,StepsStone Vatsa Amaze,Kattupakkam,72,147,"[2, 3, 4]",2026,Under Construction
+Chennai,Pacifica Pride Towers,Padur,66.8,85.5,[2],,Ready to Move
+Chennai,VGN Aspire Gardens,Avadi,99,124,"[2, 3]",2026,Under Construction
+Chennai,VGN Pride de Villa,Padur,116,178,[3],,Ready to Move
+Chennai,Vijay Raja VRX Magna,Thirumazhisai,25,36.1,"[1, 2]",,Ready to Move
+Chennai,Urbanrise Codename The Game Changer,Siruseri,30.3,61.5,[2],2027,Under Construction
+Chennai,LML Skyliving,Tambaram West Tambaram,76,122,"[2, 3]",2028,Under Construction
+Chennai,KG Impressions,Mogappair,99,202,"[2, 3, 4]",,Ready to Move
+Chennai,Jones Cassia,Ottiambakkam,205,260,"[3, 4, 5]",2026,Under Construction
+Chennai,KG North Bay,Tondiarpet,115,193,"[2, 3, 4]",2026,Under Construction
+Chennai,G Square Pavillion,Singaperumal Koil,33,80,[],,Ready to Move
+Chennai,Navins Hanging Gardens,Valasaravakkam,154,249,"[2, 3]",,Ready to Move
+Chennai,G Square Regal Park,Vandalur,54.5,1150,[],,Ready to Move
+Chennai,KG ROSETTA,Egmore,290,415,"[3, 4]",2033,Under Construction
+Chennai,VGN Richmond Towers,Guindy,118,176,"[2, 3]",2027,Under Construction
+Chennai,KG Kingdom of Joy,Valarpuram,14.9,84.4,[],,Ready to Move
+Chennai,Jones Orchid Avenue,Mambakkam,34.7,132,[],,Ready to Move
+Chennai,KG Bliss on the Bay,Thiruvanmiyur,530,686,"[3, 4]",,Ready to Move
+Chennai,BSCPL Bollineni ZION,Omr,63.1,121,"[2, 3]",2030,Under Construction
+Chennai,Malles Adhika,Perumbakkam,62.3,86.3,"[2, 3]",,Ready to Move
+Chennai,Nest Charisma,Mannivakkam,72,78.8,[3],,Ready to Move
+Chennai,KG Shree Prem Vihar,Tiruvottiyur,66.1,97,[],,Ready to Move
+Chennai,LML League One,Kattupakkam,77,118,"[2, 3]",2026,Under Construction
+Chennai,Alamo XS Real Tuscany,Mahindra World City,33,33.1,[1],,Ready to Move
+Chennai,Brigade Residences,Perungudi,193,717,[],,Ready to Move
+Chennai,Casagrand Hola Chennai,Sholinganallur,73,321,"[2, 3, 4]",2027,Under Construction
+Chennai,Casagrand Osaka,Iyyappanthangal,80,139,"[3, 4]",2029,Under Construction
+Chennai,Casagrand Madelyn,Thirumudivakkam,61,94,"[2, 3]",2028,Under Construction
+Chennai,Casagrand Reva,Pallavaram,58,141,"[2, 3, 4]",2029,Under Construction
+Chennai,Green Estates by Mahindra,Chengalpattu,41,114,[2026],2026,Under Construction
+Chennai,NCC Urban Ivy Towers,Pallavaram,104,166,[2028],2028,Under Construction
+Chennai,Ayyan achyut,Medavakkam,79.4,93.3,"[2, 3]",2026,Under Construction
+Chennai,Jains Seven 77,Perungudi,119,187,[2026],2026,Under Construction
+Chennai,Kochar Jewel,Velachery,216,361,[],,Ready to Move
+Chennai,Radiance Eternity,Thoraipakkam,168,337,[2030],2030,Under Construction
+Chennai,DRA Infinique,Valasaravakkam,214,250,[2026],2026,Under Construction
+Chennai,Casagrand French Town,Medavakkam,75,194,"[3, 4]",2027,Under Construction
+Chennai,Puravankara Purva Somerset House,Guindy,365,699,[],,Ready to Move
+Chennai,Incor PBEL City,Kelambakkam,71.2,94.4,[2027],2027,Under Construction
+Chennai,Casagrand Avenue Park,Perungudi,155,276,[2026],2026,Under Construction
+Chennai,Mahindra Lakewoods,Chengalpattu,49,97,[2],2029,Under Construction
+Chennai,Casagrand Laurels,Thazhambur,190,190,[4],2026,Under Construction
+Chennai,Rohaan Ashoka,Perumbakkam,81.1,81.1,[],,Ready to Move
+Chennai,Casagrand Massimo,Kundrathur,64,131,"[2, 3, 4]",2027,Under Construction
+Chennai,Appaswamy Parkhouse Mews,Guindy,368,505,"[3, 4]",,Ready to Move
+Chennai,Casagrand First City,Sholinganallur,60,70,[2],2026,Under Construction
+Chennai,Casagrand Aria,Tambaram,56,58,[2],2026,Under Construction
+Chennai,Casagrand Flagship,Pallikaranai,76,146,"[2, 3, 4]",2026,Under Construction
+Chennai,Casagrand Primrose,Perungalathur,53,190,"[2, 3, 4]",2027,Under Construction
+Chennai,Casagrand Elysium,Gerugambakkam,73,116,"[2, 3]",2027,Under Construction
+Chennai,Casagrand Cloud 9,Sholinganallur,167,167,[4],2026,Under Construction
+Chennai,Casagrand Majestica,Manapakkam,91,180,"[2, 3, 4]",2027,Under Construction
+Chennai,Casagrand Mercury,Perambur,117,406,"[2, 3, 4, 5]",2029,Under Construction
+Chennai,Casagrand Highclere,Kundrathur,68,93,"[2, 3]",2028,Under Construction
+Chennai,Casagrand Casamia,Pallavaram,69,174,"[2, 3, 4]",2029,Under Construction
+Chennai,Casagrand Jarvis,Siruseri,76,144,"[2, 3, 4]",2027,Under Construction
+Chennai,TVS Emerald Luxor,Anna Nagar,293,423,[2028],2028,Under Construction
+Chennai,Tulive Grandezza,Koyambedu,156,356,"[3, 5]",,Ready to Move
+Chennai,ATH Ananterra,East Tambaram,136,240,"[2, 3, 4]",2026,Under Construction
+Chennai,Sameera Iris,Kundrathur,25.6,72,[],,Ready to Move
+Chennai,Casagrand Selenia,Kelambakkam,150,153,[3],2026,Under Construction
+Chennai,Premier JJS Sakthi Nagar,Sriperumbudur,22.2,43.2,[],,Ready to Move
+Chennai,Purva Windermere,Pallikaranai,52,123,[2029],2029,Under Construction
+Chennai,Voora One Sea,Kanathur,82.1,116,[2031],2031,Under Construction
+Chennai,KG Eleganza,Maduravoyal,99,202,[2026],2026,Under Construction
+Chennai,Shriram Park 63,Grand Southern Trunk Road,48.9,175,[2027],2027,Under Construction
+Chennai,VGN Grandeur,Porur,144,180,[],,Ready to Move
+Chennai,Purva Raagam,Thirumazhisai,15,76.6,[],,Ready to Move
+Chennai,Nutech Central Park,Porur,74.4,138,[2031],2031,Under Construction
+Chennai,Dra iheart,Navalur,108,198,[2033],2033,Under Construction
+Chennai,Shriram 122 West,Mangadu,55,86.4,[2028],2028,Under Construction
+Chennai,XS Real Catalunya City,Siruseri,71.6,90.2,[],,Ready to Move
+Chennai,DAC Prospera,Iyyappanthangal,83.9,132,[2027],2027,Under Construction
+Chennai,Lifestyle Podium,T Nagar,479,584,[],,Ready to Move
+Chennai,Radiance The Prime,Pammal,54.8,181,[2031],2031,Under Construction
+Chennai,Purva Soukhyam,Guduvancheri,39,79.2,[],,Ready to Move
+Chennai,Radiance Solitaire,Madhavaram,53.2,161,[2029],2029,Under Construction
+Chennai,Provident Bayscape,Kelambakkam,64,94,"[2, 3]",2028,Under Construction
+Chennai,Ashiana Swarang,Nemmeli,,,"[1, 2, 3]",2027,Under Construction
+Chennai,Arun Excello Haripriya,Guduvancheri,,,"[1, 2]",,Ready to Move
+Chennai,Arun Excello Samanta,Singaperumal Koil,,,[1],,Ready to Move
+Chennai,Dac Centum,East Tambaram,83.9,96.4,"[2, 3]",,Ready to Move
+Chennai,Appaswamy Platina,Mylapore,,,"[2, 3, 4]",,Ready to Move
+Chennai,DRA Centralia,Navalur,,,[2],,Ready to Move
+Chennai,Sai Sravanthi Pavani North Star,Villivakkam,43.6,49.6,"[2, 3]",,Ready to Move
+Chennai,Vijay Raja VRX360,Thirumazhisai,,,[1],,Ready to Move
+Chennai,Akshaya Tango,Thoraipakkam,,,"[2, 3, 5]",,Ready to Move
+Chennai,DAC Chromantique,Chitlapakkam,59.8,124,"[2, 3]",,Ready to Move
+Chennai,Raunaq Garden Wood,Pallavaram,,,"[2, 3]",,Ready to Move
+Chennai,Casagrand Southbrooke,Kelambakkam,,,"[2, 3]",2027,Under Construction
+Chennai,S and P The Address,Mambakkam,,,"[2, 3]",,Ready to Move
+Chennai,DRA Truliv Navalur,Navalur,,,[2],,Ready to Move
+Chennai,Casagrand Sereno,Thazhambur,,,"[2, 3]",,Ready to Move
+Chennai,MGP Sriya,Sholinganallur,106,154,[3],,Ready to Move
+Chennai,Thai Homes,Madipakkam,80,93.5,[2],,Ready to Move
+Chennai,S&P Signature Villas,Nedunkundram,,,"[2, 4]",,Ready to Move
+Chennai,Casagrand Athens,Mogappair,,,"[2, 3]",,Ready to Move
+Chennai,DRA Astra,Madhavaram,,,[3],2032,Under Construction
+Chennai,Shriram Divine City,Mangadu,,,"[2, 3]",,Ready to Move
+Chennai,Tulive Bellevue,Valasaravakkam,,,"[2, 3]",,Ready to Move
+Chennai,Nutech Gardens of Gaia,Akkarai,,,"[3, 4]",2029,Under Construction
+Chennai,Adityaram Golden Gate,Thaiyur,,,[],,Ready to Move
+Chennai,DAC Avenue One,Tambaram,,,[],,Ready to Move
+Chennai,Dolly Windsor Castle,Medavakkam,,,"[2, 3]",2026,Under Construction
+Chennai,ATH Valencia,Ekkatuthangal,,,"[2, 3]",2031,Under Construction
+Chennai,Adityaram Palace City Paradise,Sholinganallur,,,"[3, 4, 5]",,Ready to Move
+Chennai,DAC Prathyangira,Sholinganallur,,,"[3, 4]",2026,Under Construction
+Chennai,Dac Silicon Valley,Navalur,,,"[3, 4]",2026,Under Construction
+Chennai,Sapphire Garden,Thiruporur,,,[],,Ready to Move
+Chennai,Amara Ahaana,Kilpauk,,,[4],2028,Under Construction
+Chennai,DRA Truliv Porur,Porur,,,[2],,Ready to Move
+Chennai,VNCT Creek Residences,Nungambakkam,,,[3],2029,Under Construction
+Chennai,Sri Manishaa Royal View,Pozhichalur,,,"[1, 2]",,Ready to Move
+Chennai,DAC Manapark,Manapakkam,,,[2],,Ready to Move
+Chennai,Casagrand Vistaaz,Perungalathur,,,[3],,Ready to Move
+Chennai,TVS Emerald Serene Springs,Thaiyur,,,"[1, 2]",2029,Under Construction
+Chennai,Radiance Flourish,Tiruvottiyur,,,"[2, 3, 4]",2030,Under Construction
+Chennai,Casagrand Palm Springs,Agaramthen,,,[3],,Ready to Move
+Chennai,Aliyah Malliga Castle,Ashok Nagar,,,[],,Ready to Move
+Chennai,Jones Breeze,Sithalapakkam,,,[],,Ready to Move
+Chennai,TVS Emerald GreenAcres,Kolapakkam - Vandalur-Kelambakkam Road,70,71.6,"[2, 3]",,Ready to Move
+Chennai,LML Arshiya,Kattupakkam,,,[2],2027,Under Construction
+Chennai,Elephantine Aztec,Thirumazhisai,,,[],,Ready to Move
+Chennai,Nest Icon,Medavakkam,76.5,85.8,"[1, 2, 3]",,Ready to Move
+Chennai,Casagrand Luxeria,Navalur,,,"[3, 4]",,Ready to Move
+Chennai,Radiance Paradise,Injambakkam,,,[2027],2027,Under Construction
+Chennai,TVS Emerald Lake Shore,Pudupakkam,,,[],,Ready to Move
+Chennai,Casagrand Platinum,Perungalathur,,,"[3, 4]",2026,Under Construction
+Chennai,Casagrand Divinity,Navalur,86,138,[4],2027,Under Construction
+Chennai,Malles Swarnabhumi,Poonamallee,,,[],,Ready to Move
+Chennai,Casagrand Estilo,Pallavaram,,,[3],2026,Under Construction
+Chennai,Rajarathnam RC Meadows,Kadirvedu,,,"[2, 3, 4]",2026,Under Construction
+Chennai,Urbando Eterna,Karapakkam,,,"[2, 3]",2026,Under Construction
+Chennai,Casagrand Tranquil,Pallikaranai,86,109,"[4, 5]",,Ready to Move
+Chennai,VGK Unity Kingdom,Medavakkam,,,[3],,Ready to Move
+Chennai,Maanvis The Pinnacle,T Nagar,,,"[3, 4, 5]",2026,Under Construction

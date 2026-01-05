@@ -1,0 +1,25 @@
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ML models
+models/*.pkl
+models/*.joblib
+
+# Logs & temp files
+*.log
+*.tmp
+*.bak
+
+# Editor & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
